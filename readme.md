@@ -3,6 +3,7 @@
 v 1.0  
 Апаратна платформа: Heltec WiFi Kit 8 (ESP8266EX, 4 МБ Flash, OLED 0.91" 128×32)  
 Середовище розробки: Arduino IDE (ESP8266 Core 3.1.2)
+(ESP8266.png)
 
 ---
 
